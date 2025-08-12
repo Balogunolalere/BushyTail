@@ -1,0 +1,9 @@
+# Requirements for Chain-of-Thought Search Example
+# These are needed to run the CoT search example
+
+requests>=2.31.0
+httpx>=0.27.0
+beautifulsoup4>=4.12.0
+PyYAML>=6.0
+python-dotenv>=1.0.0
+google-genai>=0.1.0
